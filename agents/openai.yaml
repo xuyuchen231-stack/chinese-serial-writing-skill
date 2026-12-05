@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文长篇小说创作"
+  short_description: "拆解参考、建立分卷与人物档案、撰写和审校中文连载小说"
+  default_prompt: "用 $write-chinese-serial 为这部小说建立分卷计划，并按约定字数写出下一章正文。"
